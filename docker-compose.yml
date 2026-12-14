@@ -1,0 +1,8 @@
+services:
+  flight-app:
+    build: .
+    image: flight-service:1.0
+    container_name: flight-service-container
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
